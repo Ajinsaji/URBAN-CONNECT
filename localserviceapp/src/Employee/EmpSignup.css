@@ -1,0 +1,62 @@
+.emp-signup-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: #e0f0ff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.emp-signup-container h2 {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+.emp-signup-container form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #0077cc;
+  font-size: 14px;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+}
+
+.emp-signup-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0077cc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.emp-signup-container button:disabled {
+  background-color: #99ccee;
+  cursor: not-allowed;
+}
+
+.emp-signup-container .error {
+  color: red;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.emp-signup-container p {
+  text-align: center;
+  margin-top: 15px;
+}

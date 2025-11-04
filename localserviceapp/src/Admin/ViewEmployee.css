@@ -1,0 +1,233 @@
+/* ===== Main Content Adjustment for Fixed Sidebar ===== */
+.sidebar-padding {
+  margin-left: 200px; /* match sidebar width */
+  padding: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .sidebar-padding {
+    margin-left: 65px; /* collapsed sidebar width */
+  }
+}
+
+/* ===== Page Header ===== */
+.employee-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* ===== Filters ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.filters input,
+.filters select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.filters button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3b82f6;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+.filters button:hover {
+  background-color: #2563eb;
+}
+
+/* ===== Employee Grid ===== */
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* ===== Employee Card ===== */
+.employee-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ===== Employee Image ===== */
+.employee-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  border: 2px solid #e6e9ef;
+}
+
+/* ===== Employee Info ===== */
+.employee-info {
+  width: 100%;
+  text-align: center;
+}
+
+.employee-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.employee-info p {
+  font-size: 14px;
+  margin: 3px 0;
+  color: #555;
+}
+
+/* ===== Status Section ===== */
+.status-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.active {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-badge.inactive {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.status-badge.banned {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+
+.status-dropdown {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+/* ===== View Button ===== */
+.view-btn {
+  padding: 8px 12px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3b82f6;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.25s ease;
+}
+
+.view-btn:hover {
+  background-color: #2563eb;
+}
+
+/* ===== Loading & Error ===== */
+.loading,
+.error {
+  text-align: center;
+  padding: 15px;
+  font-size: 16px;
+  color: #555;
+}
+
+.error {
+  color: #d9534f;
+  background: #ffe6e6;
+  border-radius: 8px;
+  border: 1px solid #f5c2c2;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .employee-info p {
+    font-size: 13px;
+  }
+
+  .status-section {
+    flex-direction: column;
+  }
+}
+/* ===== Employee Action Buttons ===== */
+.employee-action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.view-details-btn,
+.view-history-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+/* Blue for Details */
+.view-details-btn {
+  background-color: #3b82f6;
+}
+
+.view-details-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Green for Work History */
+.view-history-btn {
+  background-color: #10b981;
+}
+
+.view-history-btn:hover {
+  background-color: #059669;
+}

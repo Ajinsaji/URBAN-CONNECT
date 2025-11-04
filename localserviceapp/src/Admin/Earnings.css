@@ -1,0 +1,53 @@
+/* Container for the Earnings page */
+.earnings-page {
+  margin-left: 250px; /* width of sidebar */
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+}
+
+/* Page heading */
+.earnings-page h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* Earnings card */
+.earnings-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 40px 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Card heading */
+.earnings-card h2 {
+  margin-bottom: 15px;
+  color: #007bff;
+  font-size: 22px;
+}
+
+/* Amount text */
+.earnings-card p {
+  font-size: 26px;
+  font-weight: bold;
+  color: #28a745; /* green for money */
+  margin: 0;
+}
+
+/* Optional: make it responsive */
+@media screen and (max-width: 768px) {
+  .earnings-page {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .earnings-card {
+    width: 100%;
+    padding: 30px 20px;
+  }
+}

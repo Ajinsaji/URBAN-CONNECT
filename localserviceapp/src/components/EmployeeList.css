@@ -1,0 +1,97 @@
+.employee-list-page {
+  padding: 30px 20px;
+  max-width: 1300px;
+  margin: auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.employee-list-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.employee-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Light Blue Strip on top of card */
+.card-top-strip {
+  width: 100%;
+  height: 6px;
+  background-color: #b3d9ff;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.employee-image-wrapper {
+  position: relative;
+}
+
+.employee-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.employee-info {
+  padding: 15px 20px;
+  flex-grow: 1;
+}
+
+.employee-info h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #0077cc;
+}
+
+.employee-info p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.book-now-btn {
+  margin: 15px 20px 20px;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.book-now-btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.no-data,
+.loading,
+.error {
+  text-align: center;
+  color: #777;
+  font-size: 1.1rem;
+  margin-top: 50px;
+}

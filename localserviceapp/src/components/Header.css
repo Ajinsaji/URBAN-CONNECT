@@ -1,0 +1,56 @@
+.Header_main {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding-bottom: 20px;
+}
+
+.Header_options_all {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+
+}
+
+.Header_option {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+  padding-left: 25px;
+  padding-top: 20px;
+}
+
+.Header_option:hover {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+.notification-link {
+  position: relative;
+  display: inline-block;
+  width: 25px; 
+  height: 25px;
+}
+
+
+.notification-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(50%, -50%); 
+  background: #ff4d4f;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

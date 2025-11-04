@@ -1,0 +1,135 @@
+/* Header Container */
+.emp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+  background: #007bff;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.emp-logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+.emp-nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.emp-nav li {
+  display: flex;
+  align-items: center;
+}
+
+.emp-nav a,
+.logout-btn {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Hover Effect */
+.emp-nav a:hover,
+.logout-btn:hover {
+  color: #ffda79;
+}
+
+/* Icons */
+.icon {
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .emp-header {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .emp-nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+  }
+}
+.emp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #007bff;
+  color: white;
+}
+
+.emp-logo {
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.emp-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.emp-nav a, .logout-btn {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+
+.logout-btn {
+  background: transparent;
+  border: none;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+.notif-wrapper {
+  position: relative;
+}
+
+.notif-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #ff4d4f;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 50%;
+}

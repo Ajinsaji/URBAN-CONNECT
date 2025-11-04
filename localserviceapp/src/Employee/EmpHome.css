@@ -1,0 +1,175 @@
+/* General Container */
+.emp-home-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Welcome Banner */
+.welcome-banner {
+  text-align: center;
+  background-color: #f5f7ff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-banner h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.welcome-banner p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Dashboard Card */
+.dashboard-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.dashboard-card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.dashboard-card p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.status-active {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.status-inactive {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Pending Works Card - ALERT STYLE */
+.pending-works-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff5f5;
+  border: 2px solid #ff4d4d;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(255, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+}
+
+.pending-works-container:hover {
+  background: #ffeaea;
+  transform: scale(1.02);
+}
+
+.pending-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d8000c;
+  margin-bottom: 5px;
+}
+
+.pending-desc {
+  font-size: 14px;
+  color: #a80000;
+  margin-bottom: 8px;
+}
+
+.pending-badge {
+  display: inline-block;
+  background-color: #ff1a1a;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 6px 16px;
+  border-radius: 30px;
+  box-shadow: 0 3px 6px rgba(255, 0, 0, 0.3);
+  margin-top: 8px;
+  animation: pulse 1.5s infinite;
+}
+
+.pending-none {
+  display: inline-block;
+  background-color: #22c55e;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 6px 16px;
+  border-radius: 30px;
+  box-shadow: 0 3px 6px rgba(34, 197, 94, 0.3);
+  margin-top: 8px;
+}
+
+/* Pulse Animation for Alert Badge */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 26, 26, 0.7);
+  }
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px 5px rgba(255, 26, 26, 0.5);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 26, 26, 0.7);
+  }
+}
+
+/* Action Buttons */
+.emp-actions-dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.emp-actions-dashboard .btn {
+  padding: 10px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #fff;
+}
+
+.emp-actions-dashboard .btn.update { background-color: #007bff; }
+.emp-actions-dashboard .btn.bookings { background-color: #17a2b8; }
+.emp-actions-dashboard .btn.notify { background-color: #ffc107; color: #000; }
+.emp-actions-dashboard .btn.payment { background-color: #28a745; }
+.emp-actions-dashboard .btn.logout { background-color: #dc3545; }
+
+.emp-actions-dashboard .btn:hover {
+  opacity: 0.85;
+}
+
+/* Loading & Error */
+.loading,
+.error {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 18px;
+  color: #555;
+}
+
+.error {
+  color: #dc3545;
+}

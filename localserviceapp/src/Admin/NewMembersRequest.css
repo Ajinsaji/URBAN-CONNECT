@@ -1,0 +1,274 @@
+/* ===== Dashboard Container ===== */
+.dashboard-container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+/* ===== Adjust main content to avoid fixed sidebar ===== */
+.main-content {
+  max-width: 1300px;
+  margin: 25px auto;
+  padding: 20px;
+  margin-left: 200px; /* match .admin-header width */
+}
+
+/* ===== Responsive adjustment for collapsed sidebar ===== */
+@media screen and (max-width: 768px) {
+  .main-content {
+    margin-left: 65px; /* match collapsed sidebar width */
+  }
+}
+
+/* ===== Page Header ===== */
+.main-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* ===== Loading & Error Messages ===== */
+.loading,
+.error {
+  text-align: center;
+  padding: 15px;
+  font-size: 16px;
+}
+
+.error {
+  color: #d9534f;
+  background: #ffe6e6;
+  border-radius: 8px;
+  border: 1px solid #f5c2c2;
+}
+
+/* ===== No Requests ===== */
+.no-requests {
+  text-align: center;
+  font-size: 16px;
+  color: #777;
+  margin-top: 20px;
+}
+
+/* ===== Grid Layout ===== */
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 22px;
+}
+
+/* ===== Member Card ===== */
+.member-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.25s ease-in-out;
+  border: 1px solid #e6e9ef;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Card Header ===== */
+.member-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== Status Badge ===== */
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.status-badge.approved {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-badge.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.status-badge.pending {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+
+/* ===== Member Image ===== */
+.member-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  border: 2px solid #e6e9ef;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.member-image:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Member Info ===== */
+.member-info {
+  width: 100%;
+  background: #f9fbfd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 16px;
+  border: 1px solid #e6e9ef;
+}
+
+.member-info h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: #2c3e50;
+}
+
+.member-info p {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #444;
+}
+
+.member-info strong {
+  color: #2c3e50;
+}
+
+/* ===== Action Buttons ===== */
+.action-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.action-buttons button {
+  flex: 1;
+  padding: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.25s ease-in-out;
+}
+
+.approve-btn {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.approve-btn:hover {
+  background-color: #218838;
+}
+
+.reject-btn {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.reject-btn:hover {
+  background-color: #c82333;
+}
+
+.delete-btn {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #5a6268;
+}
+
+.action-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .member-info p {
+    font-size: 13px;
+  }
+
+  .action-buttons button {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+}
+
+
+/* ===== User Details & Employee Details Wrapper ===== */
+.member-user-details,
+.member-employee-details {
+  width: 100%;
+  background: #f9fbfd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 16px;
+  border: 1px solid #e6e9ef;
+}
+
+.member-user-details h4,
+.member-employee-details h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  border-bottom: 1px solid #e6e9ef;
+  padding-bottom: 6px;
+}
+
+/* ===== Details List Styling ===== */
+.member-user-details p,
+.member-employee-details p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #444;
+  display: flex;
+  justify-content: space-between;
+}
+
+.member-user-details strong,
+.member-employee-details strong {
+  color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+  .member-user-details p,
+  .member-employee-details p {
+    font-size: 13px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

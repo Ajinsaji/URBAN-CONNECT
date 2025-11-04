@@ -1,0 +1,167 @@
+/* === Page Styling === */
+.employee-details-page {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  padding-bottom: 30px;
+}
+
+/* === Main Container === */
+.employee-details-container {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* === Back Button === */
+.back-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* === Employee Card === */
+.employee-details-card {
+  display: flex;
+  gap: 25px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  transition: all 0.3s ease-in-out;
+}
+
+.employee-details-card:hover {
+  transform: scale(1.01);
+}
+
+/* === Image Section === */
+.employee-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.employee-detail-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 3px solid #e0e0e0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.employee-detail-image:hover {
+  transform: scale(1.05);
+}
+
+/* === Employee Info Section === */
+.employee-detail-info {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.employee-detail-info h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.employee-detail-info p {
+  font-size: 15px;
+  color: #555;
+  margin: 4px 0;
+  line-height: 1.5;
+}
+
+.employee-detail-info strong {
+  color: #222;
+}
+
+/* === WhatsApp Link === */
+.employee-detail-info a {
+  margin-left: 8px;
+  padding: 5px 10px;
+  background-color: #25d366;
+  color: #fff;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.employee-detail-info a:hover {
+  background-color: #1da851;
+}
+
+/* === Edit Button === */
+.edit-btn {
+  background-color: #2ecc71;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  width: fit-content;
+  box-shadow: 0 4px 12px rgba(46, 204, 113, 0.3);
+  transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+  background-color: #27ae60;
+  transform: scale(1.05);
+}
+
+/* === Loading & Error States === */
+.loading,
+.error {
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* === Responsive Design === */
+@media screen and (max-width: 768px) {
+  .employee-details-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .employee-detail-info {
+    align-items: center;
+  }
+
+  .employee-detail-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .back-btn {
+    display: block;
+    margin: 0 auto 15px;
+  }
+}

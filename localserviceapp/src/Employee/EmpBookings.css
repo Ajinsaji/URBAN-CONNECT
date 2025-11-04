@@ -1,0 +1,124 @@
+/* EmpBookings.css */
+
+.bookings-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filter-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #0275d8;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.filter-buttons button:hover {
+  background-color: #025aa5;
+  transform: translateY(-2px);
+}
+
+/* Booking Cards */
+.booking-card {
+  background-color: #f0f8ff; /* light blue background for cards */
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Status Badge */
+.status-badge {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.pending {
+  background-color: #f0ad4e;
+}
+
+.status-badge.approved {
+  background-color: #5cb85c;
+}
+
+.status-badge.rejected {
+  background-color: #d9534f;
+}
+
+/* Booking Info */
+.booking-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.booking-card a {
+  color: #25d366; /* WhatsApp green */
+  text-decoration: none;
+}
+
+.booking-card a:hover {
+  text-decoration: underline;
+}
+
+/* Approve/Reject Buttons */
+.booking-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.booking-buttons button {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.booking-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+.booking-buttons button:nth-child(1) {
+  background-color: #5cb85c; /* approve */
+}
+
+.booking-buttons button:nth-child(2) {
+  background-color: #d9534f; /* reject */
+}

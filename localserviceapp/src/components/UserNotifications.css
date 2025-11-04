@@ -1,0 +1,123 @@
+/* UserNotifications.css */
+
+/* Main container */
+.notifications-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.notifications-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Notification list */
+.notifications-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Notification item */
+.notifications-container li {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.notifications-container li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Read/Unread styling */
+.notifications-container li.unread {
+  border-left: 4px solid #007bff;
+}
+
+.notifications-container li.read {
+  opacity: 0.7;
+  border-left: 4px solid #ccc;
+}
+
+/* Notification title and message */
+.notifications-container li h4 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+  color: #222;
+  font-weight: 600;
+}
+
+.notifications-container li p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Link inside notification */
+.notifications-container li a {
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.notifications-container li a:hover {
+  text-decoration: underline;
+}
+
+/* Amount verification input */
+.notifications-container li input[type="number"] {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.notifications-container li input[type="number"]:focus {
+  border-color: #007bff;
+}
+
+/* Buttons */
+.notifications-container li button {
+  padding: 6px 12px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.notifications-container li button:hover {
+  background: #3399ff;
+}
+
+/* Loading and error text */
+.loading-text,
+.error-text {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 30px;
+  color: #666;
+}
+
+/* Small date text */
+.notifications-container li small {
+  font-size: 12px;
+  color: #888;
+  display: block;
+  margin-top: 8px;
+}

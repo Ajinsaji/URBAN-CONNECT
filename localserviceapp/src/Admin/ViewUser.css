@@ -1,0 +1,118 @@
+/* ===== Main Content Adjustment for Fixed Sidebar ===== */
+.main-content {
+  margin-left: 200px; /* match sidebar width */
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+@media screen and (max-width: 768px) {
+  .main-content {
+    margin-left: 65px; /* collapsed sidebar width */
+  }
+}
+
+/* ===== Container ===== */
+.view-user-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Page Header ===== */
+.view-user-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* ===== Table Styling ===== */
+.view-user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.view-user-table thead {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.view-user-table th,
+.view-user-table td {
+  padding: 12px 15px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.view-user-table tbody tr {
+  border-bottom: 1px solid #e6e9ef;
+  transition: background 0.25s ease;
+}
+
+.view-user-table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+.view-user-table tbody tr[style*="opacity: 0.6"] {
+  background-color: #f8d7da;
+}
+
+/* ===== Ban/Unban Button ===== */
+.view-user-table button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.25s ease-in-out;
+}
+
+.view-user-table button:hover {
+  opacity: 0.85;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .view-user-table th,
+  .view-user-table td {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  .view-user-table button {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .view-user-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .view-user-table thead {
+    display: none;
+  }
+
+  .view-user-table tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e6e9ef;
+  }
+
+  .view-user-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .view-user-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #555;
+  }
+}

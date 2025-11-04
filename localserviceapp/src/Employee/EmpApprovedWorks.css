@@ -1,0 +1,115 @@
+/* Container */
+.approved-works-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 15px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Grid */
+.approved-works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.approved-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.approved-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.25);
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-header h3 {
+  font-size: 1.2rem;
+  color: #007bff;
+  margin: 0;
+}
+
+.client-name {
+  font-size: 0.9rem;
+  color: #555;
+  background-color: #e7f1ff;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+/* Card Info */
+.card-info p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* Complete Section */
+.complete-section {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Inputs */
+.amount-input {
+  width: 80px !important;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.comment-input {
+  flex: 1;
+  min-width: 150px;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.complete-btn {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.3s;
+}
+
+.complete-btn:hover {
+  background-color: #218838;
+}
+
+/* No Data */
+.no-data {
+  text-align: center;
+  color: #777;
+  margin-top: 50px;
+}
+
+/* Loading/Error */
+.loading, .error {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-top: 50px;
+}
